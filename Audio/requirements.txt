@@ -1,0 +1,5 @@
+piper-tts
+faster-whisper
+pydub
+# اختياري: فصل الكلام عن الموسيقى
+# demucs

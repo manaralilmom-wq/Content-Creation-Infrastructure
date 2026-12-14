@@ -1,0 +1,11 @@
+# مخرجات التشغيل
+*.wav
+*.mp4
+*.srt
+__pycache__/
+*.pyc
+.venv/
+venv/
+scenes/
+output/
+results/

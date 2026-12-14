@@ -1,0 +1,6 @@
+rembg
+pillow
+opencv-python
+manim
+arabic-reshaper
+python-bidi
